@@ -5,5 +5,6 @@ Kivy on graafisten käyttöliittymien toteutukseen tarkoitettu kirjasto. Sen avu
 Kirjaston asennusohjeet löytyvät  [Kivy.org:n internetsivustosta](https://kivy.org/doc/stable/gettingstarted/installation.html). Tiivistettynä asennus suoritetaan seuraavasti.
 
 1. Luodaan repositorio ja otetaan se käyttöön Visual Studio Code -editorissa.
-2. Luodaan virtuaaliympäristö `python -m venv venv` ja aktivoidaan se `venv\scripts\`-hakemistosta löytyvän `Activate.ps1`-skriptin avulla terminaalissa.
-3. Asennettaan kirjasto 
+2. Varmistetaan, että asennusohjelmisto on ajan tasalla: `python -m pip install --upgrade pip setuptools virtualenv`
+3. Luodaan virtuaaliympäristö `python -m venv venv` ja aktivoidaan se `venv\scripts\`-hakemistosta löytyvän `Activate.ps1`-skriptin avulla terminaalissa.
+4. Asennettaan kirjasto `python -m pip install kivy[base] kivy_examples`.
